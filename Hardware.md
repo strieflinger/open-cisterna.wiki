@@ -7,4 +7,4 @@ The bill of materials for the Open Cistern sensor is short.
 1. An IP67 case for housing the electronics (~ 10€).
 1. A network cable for connecting the POE splitter to your POE switch (~ 10€).
 
-The overall cost of 165€ are dominated by the sensor.
+The overall cost of 165€ is dominated by the sensor.

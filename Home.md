@@ -8,4 +8,4 @@ It is designed to run on a SBC-based [[sensor hardware|Reference Hardware]].
 * The sensor will be operated in a rough environment, hence the reference hardware is ready for underground installation in a high moisture environment.
 * The system must be easily installable. Hence, the only external connection is Ethernet for communication and power supply (POE).
 * The system must integrate well into existing Smart Homes. Hence, we will provide a [OpenHAB 2 binding for Open Cisterna](https://github.com/slotbaer/open-cisterna-openhab). Contributions of other integrations are welcome.
-* The effort to implement and maintain the code should be as small as possible. Hence, Open Cisterna makes heavy use of OSS and itself is OSS with a permissive license.
+* The effort to implement and maintain the code should be as small as possible. Hence, Open Cisterna makes heavy use of OSS. To give something back to the world it is itself OSS with a permissive license.

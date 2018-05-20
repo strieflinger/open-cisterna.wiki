@@ -17,3 +17,5 @@ Select `Interfacing Options / Serial`. Specify whether you want a Serial console
 Fetch range data over the serial interface `/dev/serial0` by invoking
 
     $ minicom -b 9600 -o -D /dev/serial0
+
+You will see incoming readouts like `R0325`. The number indicates the detected range to the target. So for the previous example `R0325` the detected range is 325 mm. If no target is detectable, the target will report maximum range, which is 5000 mm for the Maxbotix MB7380..

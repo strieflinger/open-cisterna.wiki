@@ -1,4 +1,4 @@
-Make sure that you have setup the hardware as described [here](https://github.com/slotbaer/open-cisterna/wiki/Hardware-Setup).
+Make sure that you have setup the hardware as described [here](https://github.com/slotbaer/open-cisterna/wiki/Setting-up-the-Range-Sensor).
 
 # Activate Serial Interface
 

@@ -1,3 +1,5 @@
+Make sure that you have setup the hardware as described [here](https://github.com/slotbaer/open-cisterna/wiki/Hardware setup).
+
 # Activate Serial Interface
 
 Enable the serial interface using `raspi-config`

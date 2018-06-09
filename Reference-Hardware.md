@@ -5,7 +5,7 @@ The bill of materials for the Open Cistern sensor reference hardware is short:
 1. A Ethernet board based on ENC28J60 ([~ 6€](https://eckstein-shop.de/ENC28J60-Ethernet-LAN-Netzwerk-Modul?curr=EUR&))
 1. Micro USB Breakout board to power both the sensor and the Pi ([~2€](https://eckstein-shop.de/Pololu-USB-Micro-B-Connector-Breakout-Board))
 1. A POE splitter ([~ 14€](https://www.amazon.de/gp/product/B01H37XQP8/)).
-1. An IP67 case for housing the electronics (~ 10€).
+1. An IP65-IP67 case for housing the electronics (~ 10€).
 1. A network cable for connecting the POE splitter to your POE switch (depends on your installation, ~ 10€).
 
 The overall cost of 150€ is dominated by the sensor.

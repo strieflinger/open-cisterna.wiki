@@ -1,0 +1,1 @@
+As of a Unifi 24 POE Switch the Open Cisterna reference hardware draws approximately 1.4 W. With a typical german electricity tariff of EUR 30 ¢/KWh, the annual electricity bill for operating the system 24/7 is roughly 4€.

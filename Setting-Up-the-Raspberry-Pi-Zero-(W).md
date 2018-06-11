@@ -9,6 +9,10 @@ After you have successfully written the OS image to the SD card, reinsert the SD
     cd boot
     touch ssh
 
+# Enable ENC28J60-based Ethernet 
+
+In order to enable wired ethernet connections over a ENC28J60 board you have to enable SPI using `sudo raspi-config`. After that turning on the support for wired connections is as easy as append `dtoverlay=enc28j60` to `/boot/config.txt` and rebooting.
+
 # Configure Wifi (Optional)
 
 In case you have a Pi Zero W and you want to connect over Wifi configure WPA Supplicant by creating a configuration file in the `boot` folder
@@ -24,7 +28,7 @@ The contents of that file should be
         key_mgmt=WPA-PSK
     }
 
-# Disable Wifi completely
+# Disable Wifi completely (Optional)
 
 In case you have a wired connection you may want to disable wifi (usually you anyway won't get a connection when the sensor is deployed in the cistern). To do that you should edit `/boot/config.txt` by appending `dtoverlay=pi3-disable-wifi`.
 

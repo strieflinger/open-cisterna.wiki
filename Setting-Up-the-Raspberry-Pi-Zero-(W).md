@@ -24,6 +24,10 @@ The contents of that file should be
         key_mgmt=WPA-PSK
     }
 
+# Disable Wifi completely
+
+In case you have a wired connection you may want to disable wifi (usually you anyway won't get a connection when the sensor is deployed in the cistern). To do that you should edit `/boot/config.txt` by appending `dtoverlay=pi3-disable-wifi`.
+
 # Change the Hostname (Optional)
 
 You might want to change the hostname of your Pi to avoid name collisions. To rename to `opencisterna` invoke 

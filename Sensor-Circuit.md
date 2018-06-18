@@ -12,6 +12,7 @@ The sensor circuit is available as a [Fritzing project](https://github.com/slotb
 | RPI Pin 2 (5V Power)     | microB VBUS   |
 | RPI Pin 6 (5V Power)     | microB GND    |
 | RPI Pin 10 (BCM 15 RXD)  | Maxbotix TX   |
+| RPI Pin 15 (BCM 22)      | Maxbotix RX   |
 | RPI Pin 19 (BCM 10 MOSI) | ENC28J60 SI   |
 | RPI Pin 21 (BCM 9 MISO)  | ENC28J60 SO   |
 | RPI Pin 22 (BCM 25)      | ENC28J60 INT  |

@@ -45,3 +45,9 @@ Feel free to use whatever name you want.
 You can change the password of the default user `pi` using
 
     $ passwd
+
+# Setting the timezone
+
+Localizing system time can be done easily using
+
+    $ sudo dpkg-reconfigure tzdata
